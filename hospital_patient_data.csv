@@ -1,0 +1,801 @@
+Patient_ID,Date,Doctor,Department,Patient_Type,Referral_Channel,Revenue_INR,Converted,Region
+P0001,23-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,2506,Yes,Kothrud
+P0002,12-12-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,744,Yes,Viman Nagar
+P0003,15-09-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,5823,No,Aundh
+P0004,22-04-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,6716,No,Aundh
+P0005,23-06-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,1337,Yes,Kothrud
+P0006,02-07-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,6477,Yes,Kothrud
+P0007,12-07-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,5566,No,Wakad
+P0008,22-10-2024,Dr. Sunita Desai,Oncology,IPD,Doctor Referral,101673,Yes,Pimpri
+P0009,10-02-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,51434,Yes,Wakad
+P0010,24-03-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,2687,No,Kothrud
+P0011,07-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,1838,Yes,Pimpri
+P0012,23-11-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,2376,No,Wakad
+P0013,24-07-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,7679,No,Viman Nagar
+P0014,01-12-2024,Dr. Meera Iyer,Dermatology,OPD,Camp,4258,Yes,Hadapsar
+P0015,06-05-2024,Dr. Vikram Joshi,Gynaecology,IPD,Insurance,91484,Yes,Viman Nagar
+P0016,11-03-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,7554,Yes,Hadapsar
+P0017,14-12-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,3626,Yes,Kalyani Nagar
+P0018,27-09-2024,Dr. Vikram Joshi,Gynaecology,IPD,Doctor Referral,104166,No,Pimpri
+P0019,24-11-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,1795,Yes,Pimpri
+P0020,13-09-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,7631,Yes,Viman Nagar
+P0021,19-03-2024,Dr. Kavita Nair,Paediatrics,IPD,Online,117056,No,Baner
+P0022,02-11-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,3473,No,Pimpri
+P0023,02-05-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,1145,Yes,Kalyani Nagar
+P0024,05-02-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,5003,Yes,Aundh
+P0025,18-04-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,103039,Yes,Kalyani Nagar
+P0026,21-09-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,1024,Yes,Viman Nagar
+P0027,28-10-2024,Dr. Sunita Desai,Oncology,OPD,Camp,5669,Yes,Kothrud
+P0028,17-01-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,2781,No,Viman Nagar
+P0029,03-10-2024,Dr. Anil Kulkarni,Neurology,IPD,Online,90525,Yes,Kalyani Nagar
+P0030,27-07-2024,Dr. Sunita Desai,Oncology,OPD,Camp,4031,Yes,Aundh
+P0031,27-08-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,1306,Yes,Wakad
+P0032,25-02-2024,Dr. Sunita Desai,Oncology,OPD,Online,4175,Yes,Hadapsar
+P0033,22-05-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,4130,No,Kothrud
+P0034,26-01-2024,Dr. Rajesh Sharma,Cardiology,IPD,Corporate,36798,Yes,Kalyani Nagar
+P0035,19-04-2024,Dr. Sanjay Patil,General Medicine,IPD,Corporate,64672,Yes,Aundh
+P0036,15-05-2024,Dr. Meera Iyer,Dermatology,OPD,Camp,6484,No,Kalyani Nagar
+P0037,20-03-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,5244,No,Baner
+P0038,09-06-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,4619,No,Hadapsar
+P0039,30-01-2024,Dr. Priya Mehta,Orthopaedics,IPD,Doctor Referral,92992,Yes,Viman Nagar
+P0040,25-07-2024,Dr. Priya Mehta,Orthopaedics,IPD,Online,47271,Yes,Baner
+P0041,13-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,5130,Yes,Pimpri
+P0042,14-04-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,1572,No,Pimpri
+P0043,22-08-2024,Dr. Kavita Nair,Paediatrics,IPD,Doctor Referral,16220,Yes,Kothrud
+P0044,07-02-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,3359,No,Viman Nagar
+P0045,08-07-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,6263,Yes,Baner
+P0046,07-12-2024,Dr. Vikram Joshi,Gynaecology,IPD,Doctor Referral,32601,Yes,Kothrud
+P0047,10-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,2225,No,Viman Nagar
+P0048,17-12-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,7916,No,Baner
+P0049,17-02-2024,Dr. Sanjay Patil,General Medicine,IPD,Doctor Referral,15464,Yes,Hadapsar
+P0050,22-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Insurance,5019,No,Baner
+P0051,27-02-2024,Dr. Priya Mehta,Orthopaedics,IPD,Camp,34536,Yes,Wakad
+P0052,25-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,3025,Yes,Baner
+P0053,02-07-2024,Dr. Sunita Desai,Oncology,OPD,Camp,1342,Yes,Aundh
+P0054,13-11-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,36299,No,Hadapsar
+P0055,30-07-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,6909,No,Viman Nagar
+P0056,16-05-2024,Dr. Anil Kulkarni,Neurology,IPD,Doctor Referral,65140,No,Kalyani Nagar
+P0057,23-04-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,60830,Yes,Viman Nagar
+P0058,24-04-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,3189,Yes,Kothrud
+P0059,22-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,6066,No,Wakad
+P0060,15-01-2024,Dr. Priya Mehta,Orthopaedics,IPD,Walk-In,38405,Yes,Pimpri
+P0061,20-01-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,6468,No,Aundh
+P0062,06-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,2057,Yes,Aundh
+P0063,01-01-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,5941,No,Wakad
+P0064,05-12-2024,Dr. Priya Mehta,Orthopaedics,IPD,Walk-In,81469,Yes,Aundh
+P0065,16-06-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,1542,Yes,Aundh
+P0066,12-12-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,3826,Yes,Baner
+P0067,04-06-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,5469,No,Kalyani Nagar
+P0068,14-08-2024,Dr. Meera Iyer,Dermatology,OPD,Online,4376,No,Hadapsar
+P0069,03-12-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,5685,Yes,Kothrud
+P0070,30-04-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,1707,Yes,Viman Nagar
+P0071,31-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,5215,Yes,Aundh
+P0072,10-09-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,6133,Yes,Kothrud
+P0073,05-08-2024,Dr. Sunita Desai,Oncology,OPD,Camp,4743,Yes,Viman Nagar
+P0074,03-03-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,5968,Yes,Wakad
+P0075,14-08-2024,Dr. Sanjay Patil,General Medicine,IPD,Online,73446,No,Kalyani Nagar
+P0076,18-08-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,51347,No,Kalyani Nagar
+P0077,16-11-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,6345,Yes,Pimpri
+P0078,20-06-2024,Dr. Kavita Nair,Paediatrics,IPD,Doctor Referral,33136,Yes,Aundh
+P0079,21-12-2024,Dr. Anil Kulkarni,Neurology,IPD,Doctor Referral,69377,Yes,Kalyani Nagar
+P0080,31-07-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,3690,No,Baner
+P0081,21-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Walk-In,2946,No,Aundh
+P0082,02-10-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,4070,Yes,Aundh
+P0083,21-06-2024,Dr. Sanjay Patil,General Medicine,IPD,Insurance,31728,No,Baner
+P0084,20-07-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,1611,No,Hadapsar
+P0085,26-01-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,4224,Yes,Aundh
+P0086,22-05-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,4352,Yes,Baner
+P0087,28-06-2024,Dr. Sunita Desai,Oncology,OPD,Camp,829,No,Viman Nagar
+P0088,12-04-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,1534,Yes,Kothrud
+P0089,15-10-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,6782,Yes,Kothrud
+P0090,24-03-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,3055,Yes,Aundh
+P0091,22-07-2024,Dr. Sunita Desai,Oncology,OPD,Camp,7304,Yes,Kothrud
+P0092,22-12-2024,Dr. Vikram Joshi,Gynaecology,IPD,Online,30866,No,Baner
+P0093,26-06-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,4644,Yes,Baner
+P0094,03-08-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,5706,No,Kalyani Nagar
+P0095,28-12-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,4774,No,Pimpri
+P0096,11-11-2024,Dr. Meera Iyer,Dermatology,OPD,Camp,5353,Yes,Viman Nagar
+P0097,14-02-2024,Dr. Vikram Joshi,Gynaecology,IPD,Corporate,113366,Yes,Aundh
+P0098,21-06-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,1989,Yes,Wakad
+P0099,12-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,6244,No,Baner
+P0100,21-09-2024,Dr. Sunita Desai,Oncology,OPD,Camp,3829,Yes,Viman Nagar
+P0101,19-12-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,4171,No,Kothrud
+P0102,30-05-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,3008,No,Wakad
+P0103,30-08-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,5008,Yes,Kalyani Nagar
+P0104,18-05-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,6408,Yes,Kothrud
+P0105,01-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,4466,Yes,Pimpri
+P0106,21-02-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,1969,Yes,Hadapsar
+P0107,20-05-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,53290,No,Hadapsar
+P0108,22-11-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,5202,Yes,Kalyani Nagar
+P0109,13-08-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,2568,No,Kalyani Nagar
+P0110,28-02-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,5226,Yes,Baner
+P0111,18-03-2024,Dr. Anil Kulkarni,Neurology,IPD,Walk-In,26164,No,Kothrud
+P0112,12-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,2348,No,Aundh
+P0113,18-08-2024,Dr. Meera Iyer,Dermatology,OPD,Online,4012,Yes,Baner
+P0114,08-11-2024,Dr. Priya Mehta,Orthopaedics,IPD,Corporate,96987,Yes,Kothrud
+P0115,21-03-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,1782,Yes,Kalyani Nagar
+P0116,18-12-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,2860,No,Kalyani Nagar
+P0117,06-02-2024,Dr. Sunita Desai,Oncology,IPD,Camp,92304,No,Viman Nagar
+P0118,05-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,1720,No,Hadapsar
+P0119,06-02-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,5374,No,Pimpri
+P0120,12-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,6232,Yes,Pimpri
+P0121,13-09-2024,Dr. Meera Iyer,Dermatology,OPD,Online,826,No,Wakad
+P0122,05-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,6023,No,Baner
+P0123,10-12-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,4354,Yes,Kalyani Nagar
+P0124,22-05-2024,Dr. Anil Kulkarni,Neurology,IPD,Insurance,98202,No,Kothrud
+P0125,28-08-2024,Dr. Kavita Nair,Paediatrics,OPD,Walk-In,5989,Yes,Hadapsar
+P0126,17-06-2024,Dr. Sanjay Patil,General Medicine,OPD,Walk-In,5927,No,Baner
+P0127,20-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,1449,No,Aundh
+P0128,20-09-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,4284,Yes,Viman Nagar
+P0129,22-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,5623,Yes,Baner
+P0130,14-04-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,4089,No,Kalyani Nagar
+P0131,03-03-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,119767,Yes,Hadapsar
+P0132,08-06-2024,Dr. Rajesh Sharma,Cardiology,OPD,Doctor Referral,2340,No,Kothrud
+P0133,24-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,4582,No,Pimpri
+P0134,17-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Insurance,4368,Yes,Hadapsar
+P0135,15-07-2024,Dr. Sunita Desai,Oncology,IPD,Online,112818,No,Kothrud
+P0136,21-05-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,2688,No,Pimpri
+P0137,01-06-2024,Dr. Meera Iyer,Dermatology,IPD,Insurance,85592,Yes,Wakad
+P0138,09-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Walk-In,7623,Yes,Viman Nagar
+P0139,19-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,857,Yes,Kalyani Nagar
+P0140,27-12-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,6991,No,Hadapsar
+P0141,10-09-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,3219,No,Kalyani Nagar
+P0142,21-02-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,3858,No,Hadapsar
+P0143,08-02-2024,Dr. Meera Iyer,Dermatology,IPD,Walk-In,59375,Yes,Aundh
+P0144,28-11-2024,Dr. Priya Mehta,Orthopaedics,IPD,Camp,84942,Yes,Wakad
+P0145,16-11-2024,Dr. Meera Iyer,Dermatology,IPD,Doctor Referral,95931,Yes,Pimpri
+P0146,26-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,6728,Yes,Kothrud
+P0147,15-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,876,Yes,Baner
+P0148,30-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,2500,Yes,Hadapsar
+P0149,28-03-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,5576,No,Kalyani Nagar
+P0150,25-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,2580,Yes,Baner
+P0151,26-08-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,1105,Yes,Wakad
+P0152,27-10-2024,Dr. Vikram Joshi,Gynaecology,OPD,Insurance,6155,Yes,Pimpri
+P0153,11-04-2024,Dr. Sanjay Patil,General Medicine,IPD,Doctor Referral,46091,Yes,Wakad
+P0154,21-10-2024,Dr. Vikram Joshi,Gynaecology,IPD,Walk-In,17875,No,Aundh
+P0155,20-05-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,6875,No,Baner
+P0156,06-11-2024,Dr. Meera Iyer,Dermatology,IPD,Walk-In,116677,No,Wakad
+P0157,22-04-2024,Dr. Sunita Desai,Oncology,OPD,Camp,6689,No,Hadapsar
+P0158,17-11-2024,Dr. Priya Mehta,Orthopaedics,IPD,Camp,20167,Yes,Kalyani Nagar
+P0159,18-01-2024,Dr. Kavita Nair,Paediatrics,IPD,Doctor Referral,53680,Yes,Aundh
+P0160,30-03-2024,Dr. Sunita Desai,Oncology,OPD,Online,7679,No,Pimpri
+P0161,25-03-2024,Dr. Vikram Joshi,Gynaecology,IPD,Insurance,53684,No,Wakad
+P0162,28-02-2024,Dr. Meera Iyer,Dermatology,IPD,Corporate,113848,No,Aundh
+P0163,12-10-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,614,Yes,Kothrud
+P0164,20-08-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,2647,Yes,Wakad
+P0165,25-02-2024,Dr. Sunita Desai,Oncology,OPD,Online,7743,No,Wakad
+P0166,08-11-2024,Dr. Sunita Desai,Oncology,OPD,Camp,7249,Yes,Pimpri
+P0167,28-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,804,Yes,Kalyani Nagar
+P0168,29-02-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,1611,Yes,Wakad
+P0169,09-12-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,1765,No,Kothrud
+P0170,07-09-2024,Dr. Sanjay Patil,General Medicine,IPD,Walk-In,19288,No,Viman Nagar
+P0171,15-08-2024,Dr. Meera Iyer,Dermatology,IPD,Walk-In,28022,No,Wakad
+P0172,05-10-2024,Dr. Kavita Nair,Paediatrics,OPD,Walk-In,2054,No,Kalyani Nagar
+P0173,16-02-2024,Dr. Sunita Desai,Oncology,OPD,Online,674,Yes,Wakad
+P0174,04-05-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,23992,No,Viman Nagar
+P0175,27-10-2024,Dr. Sunita Desai,Oncology,IPD,Corporate,58064,No,Baner
+P0176,21-05-2024,Dr. Anil Kulkarni,Neurology,IPD,Online,47853,No,Kothrud
+P0177,04-12-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,6971,No,Wakad
+P0178,09-01-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,6576,Yes,Kothrud
+P0179,02-02-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,4704,Yes,Kalyani Nagar
+P0180,14-09-2024,Dr. Sunita Desai,Oncology,IPD,Doctor Referral,110321,No,Pimpri
+P0181,22-08-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,7441,Yes,Kothrud
+P0182,08-09-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,3138,Yes,Kothrud
+P0183,05-03-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,4992,No,Aundh
+P0184,01-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,4024,Yes,Kothrud
+P0185,01-12-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,3889,Yes,Kalyani Nagar
+P0186,23-07-2024,Dr. Sanjay Patil,General Medicine,IPD,Walk-In,70936,Yes,Pimpri
+P0187,10-07-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,1049,Yes,Kothrud
+P0188,17-02-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,3552,No,Baner
+P0189,27-10-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,3396,No,Aundh
+P0190,27-01-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,1348,Yes,Viman Nagar
+P0191,20-03-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,3368,No,Wakad
+P0192,28-02-2024,Dr. Vikram Joshi,Gynaecology,OPD,Insurance,7423,Yes,Baner
+P0193,07-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,6256,No,Wakad
+P0194,28-06-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,5139,No,Kothrud
+P0195,13-03-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,2262,Yes,Kalyani Nagar
+P0196,23-06-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,3157,No,Kothrud
+P0197,27-01-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,907,No,Pimpri
+P0198,14-08-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,3892,Yes,Kothrud
+P0199,25-06-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,6058,Yes,Pimpri
+P0200,24-01-2024,Dr. Sunita Desai,Oncology,OPD,Online,948,Yes,Pimpri
+P0201,18-04-2024,Dr. Anil Kulkarni,Neurology,IPD,Walk-In,58007,Yes,Kalyani Nagar
+P0202,08-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,6264,Yes,Wakad
+P0203,06-02-2024,Dr. Sanjay Patil,General Medicine,IPD,Doctor Referral,72176,Yes,Kothrud
+P0204,09-06-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,5744,Yes,Kothrud
+P0205,26-07-2024,Dr. Rajesh Sharma,Cardiology,IPD,Corporate,96018,Yes,Wakad
+P0206,15-02-2024,Dr. Sanjay Patil,General Medicine,IPD,Corporate,72104,Yes,Kothrud
+P0207,21-07-2024,Dr. Vikram Joshi,Gynaecology,IPD,Corporate,58655,No,Kothrud
+P0208,18-09-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,7921,No,Wakad
+P0209,26-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,2596,Yes,Hadapsar
+P0210,01-12-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,4547,Yes,Kalyani Nagar
+P0211,14-12-2024,Dr. Kavita Nair,Paediatrics,IPD,Camp,56436,Yes,Kothrud
+P0212,28-08-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,5344,Yes,Kothrud
+P0213,07-06-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,3520,No,Kothrud
+P0214,26-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,3649,Yes,Baner
+P0215,18-08-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,4607,Yes,Baner
+P0216,18-08-2024,Dr. Priya Mehta,Orthopaedics,IPD,Walk-In,108626,Yes,Hadapsar
+P0217,21-01-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,83690,Yes,Hadapsar
+P0218,05-07-2024,Dr. Kavita Nair,Paediatrics,IPD,Insurance,68578,No,Baner
+P0219,19-11-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,5070,No,Pimpri
+P0220,09-05-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,5936,Yes,Wakad
+P0221,07-06-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,1194,Yes,Aundh
+P0222,25-11-2024,Dr. Kavita Nair,Paediatrics,IPD,Camp,107121,No,Kothrud
+P0223,26-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,3470,Yes,Viman Nagar
+P0224,23-06-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,1769,Yes,Kothrud
+P0225,16-09-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,1573,Yes,Hadapsar
+P0226,24-03-2024,Dr. Anil Kulkarni,Neurology,IPD,Online,36697,No,Baner
+P0227,29-07-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,4138,Yes,Kalyani Nagar
+P0228,29-04-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,7905,No,Wakad
+P0229,13-12-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,6874,Yes,Aundh
+P0230,23-03-2024,Dr. Sunita Desai,Oncology,IPD,Corporate,47768,Yes,Kalyani Nagar
+P0231,09-07-2024,Dr. Priya Mehta,Orthopaedics,IPD,Online,31341,Yes,Hadapsar
+P0232,19-05-2024,Dr. Meera Iyer,Dermatology,IPD,Corporate,72340,Yes,Viman Nagar
+P0233,18-08-2024,Dr. Kavita Nair,Paediatrics,IPD,Insurance,21980,Yes,Wakad
+P0234,30-04-2024,Dr. Sanjay Patil,General Medicine,IPD,Walk-In,44430,Yes,Kothrud
+P0235,28-11-2024,Dr. Kavita Nair,Paediatrics,IPD,Corporate,20020,Yes,Kalyani Nagar
+P0236,22-12-2024,Dr. Anil Kulkarni,Neurology,IPD,Insurance,73799,Yes,Kothrud
+P0237,10-01-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,4995,No,Aundh
+P0238,26-02-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,891,Yes,Kalyani Nagar
+P0239,02-02-2024,Dr. Priya Mehta,Orthopaedics,IPD,Insurance,93215,Yes,Viman Nagar
+P0240,14-03-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,3390,Yes,Aundh
+P0241,05-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,1054,No,Baner
+P0242,18-07-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,3558,Yes,Baner
+P0243,01-07-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,5882,Yes,Wakad
+P0244,09-03-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,7164,Yes,Kalyani Nagar
+P0245,22-12-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,1016,No,Kalyani Nagar
+P0246,19-01-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,7756,Yes,Pimpri
+P0247,20-09-2024,Dr. Sanjay Patil,General Medicine,IPD,Online,77049,Yes,Viman Nagar
+P0248,26-05-2024,Dr. Kavita Nair,Paediatrics,IPD,Doctor Referral,100948,Yes,Kothrud
+P0249,07-07-2024,Dr. Sanjay Patil,General Medicine,IPD,Camp,72637,No,Aundh
+P0250,22-06-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,3509,No,Pimpri
+P0251,12-02-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,7236,Yes,Pimpri
+P0252,13-06-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,2921,Yes,Aundh
+P0253,26-03-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,6454,No,Wakad
+P0254,10-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,1114,No,Aundh
+P0255,05-07-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,94635,No,Kalyani Nagar
+P0256,18-01-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,3500,Yes,Baner
+P0257,05-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,3547,Yes,Kothrud
+P0258,20-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,3075,Yes,Viman Nagar
+P0259,28-02-2024,Dr. Rajesh Sharma,Cardiology,IPD,Insurance,82861,Yes,Kothrud
+P0260,14-05-2024,Dr. Vikram Joshi,Gynaecology,IPD,Corporate,95199,Yes,Kalyani Nagar
+P0261,12-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,4203,Yes,Kalyani Nagar
+P0262,14-02-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,1031,Yes,Pimpri
+P0263,02-06-2024,Dr. Anil Kulkarni,Neurology,IPD,Camp,98584,Yes,Wakad
+P0264,17-09-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,6988,Yes,Kalyani Nagar
+P0265,14-01-2024,Dr. Kavita Nair,Paediatrics,OPD,Walk-In,4328,No,Hadapsar
+P0266,09-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,6373,No,Aundh
+P0267,28-07-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,5762,Yes,Kalyani Nagar
+P0268,14-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,5741,Yes,Hadapsar
+P0269,09-08-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,35056,Yes,Hadapsar
+P0270,14-06-2024,Dr. Sunita Desai,Oncology,OPD,Online,7831,Yes,Kothrud
+P0271,08-05-2024,Dr. Sunita Desai,Oncology,OPD,Online,2748,Yes,Pimpri
+P0272,10-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,5348,No,Hadapsar
+P0273,28-03-2024,Dr. Kavita Nair,Paediatrics,IPD,Online,20399,No,Baner
+P0274,11-02-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,49688,No,Aundh
+P0275,12-11-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,4969,Yes,Pimpri
+P0276,04-09-2024,Dr. Sunita Desai,Oncology,IPD,Camp,68227,Yes,Kothrud
+P0277,18-12-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,4466,Yes,Wakad
+P0278,06-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,3115,No,Wakad
+P0279,23-07-2024,Dr. Anil Kulkarni,Neurology,IPD,Online,88616,Yes,Viman Nagar
+P0280,26-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,1654,Yes,Pimpri
+P0281,15-07-2024,Dr. Sanjay Patil,General Medicine,OPD,Corporate,7164,Yes,Wakad
+P0282,07-04-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,4324,Yes,Pimpri
+P0283,11-09-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,4640,Yes,Viman Nagar
+P0284,20-04-2024,Dr. Kavita Nair,Paediatrics,OPD,Walk-In,4554,Yes,Kalyani Nagar
+P0285,26-05-2024,Dr. Rajesh Sharma,Cardiology,IPD,Insurance,32555,No,Wakad
+P0286,25-07-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,5171,Yes,Wakad
+P0287,10-10-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,4189,No,Pimpri
+P0288,15-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,3726,Yes,Wakad
+P0289,12-10-2024,Dr. Kavita Nair,Paediatrics,IPD,Corporate,93966,Yes,Baner
+P0290,24-01-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,7086,Yes,Kalyani Nagar
+P0291,17-03-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,3109,Yes,Pimpri
+P0292,30-10-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,4860,Yes,Pimpri
+P0293,31-08-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,1397,No,Pimpri
+P0294,18-12-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,5870,No,Viman Nagar
+P0295,27-01-2024,Dr. Meera Iyer,Dermatology,OPD,Camp,6407,Yes,Aundh
+P0296,16-03-2024,Dr. Sunita Desai,Oncology,OPD,Camp,1400,Yes,Kalyani Nagar
+P0297,09-06-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,2170,Yes,Kalyani Nagar
+P0298,01-02-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,3162,No,Kalyani Nagar
+P0299,26-09-2024,Dr. Sanjay Patil,General Medicine,OPD,Corporate,4265,No,Wakad
+P0300,06-10-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,6076,Yes,Pimpri
+P0301,08-11-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,2785,Yes,Viman Nagar
+P0302,01-06-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,107404,Yes,Kalyani Nagar
+P0303,27-06-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,6042,Yes,Aundh
+P0304,25-06-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,6350,Yes,Kalyani Nagar
+P0305,01-12-2024,Dr. Vikram Joshi,Gynaecology,IPD,Corporate,41485,No,Pimpri
+P0306,14-10-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,6569,Yes,Viman Nagar
+P0307,26-01-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,1320,Yes,Kalyani Nagar
+P0308,21-02-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,1793,Yes,Kalyani Nagar
+P0309,01-09-2024,Dr. Sunita Desai,Oncology,IPD,Walk-In,57096,Yes,Baner
+P0310,15-02-2024,Dr. Sunita Desai,Oncology,OPD,Camp,7465,No,Hadapsar
+P0311,01-08-2024,Dr. Anil Kulkarni,Neurology,IPD,Doctor Referral,67034,No,Hadapsar
+P0312,28-05-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,5437,Yes,Wakad
+P0313,25-05-2024,Dr. Meera Iyer,Dermatology,IPD,Online,83723,Yes,Hadapsar
+P0314,15-09-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,3208,Yes,Kalyani Nagar
+P0315,27-11-2024,Dr. Vikram Joshi,Gynaecology,IPD,Doctor Referral,111549,Yes,Pimpri
+P0316,17-10-2024,Dr. Sunita Desai,Oncology,OPD,Camp,7848,Yes,Aundh
+P0317,20-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,1281,Yes,Hadapsar
+P0318,01-09-2024,Dr. Kavita Nair,Paediatrics,IPD,Doctor Referral,49181,Yes,Kalyani Nagar
+P0319,16-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,5193,Yes,Wakad
+P0320,20-12-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,4312,Yes,Aundh
+P0321,17-12-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,2916,Yes,Viman Nagar
+P0322,22-04-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,6625,No,Wakad
+P0323,31-07-2024,Dr. Meera Iyer,Dermatology,IPD,Camp,43627,No,Kothrud
+P0324,26-09-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,1139,No,Kothrud
+P0325,01-02-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,1847,Yes,Kalyani Nagar
+P0326,29-02-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,26919,No,Kalyani Nagar
+P0327,29-01-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,4242,Yes,Kalyani Nagar
+P0328,10-12-2024,Dr. Vikram Joshi,Gynaecology,IPD,Insurance,48352,No,Viman Nagar
+P0329,23-10-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,6237,Yes,Baner
+P0330,05-02-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,1974,No,Aundh
+P0331,10-07-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,3577,Yes,Hadapsar
+P0332,30-11-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,3719,Yes,Viman Nagar
+P0333,02-01-2024,Dr. Rajesh Sharma,Cardiology,IPD,Insurance,103276,No,Aundh
+P0334,29-09-2024,Dr. Sanjay Patil,General Medicine,IPD,Corporate,75375,Yes,Pimpri
+P0335,06-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,3934,Yes,Baner
+P0336,03-05-2024,Dr. Sunita Desai,Oncology,OPD,Online,775,Yes,Baner
+P0337,05-05-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,4921,Yes,Baner
+P0338,12-03-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,5219,Yes,Wakad
+P0339,01-05-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,83321,Yes,Pimpri
+P0340,20-05-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,7706,No,Hadapsar
+P0341,16-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,3321,No,Aundh
+P0342,25-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,1722,Yes,Hadapsar
+P0343,02-10-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,2963,No,Hadapsar
+P0344,25-08-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,5065,Yes,Aundh
+P0345,04-05-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,1147,No,Wakad
+P0346,17-02-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,6018,Yes,Baner
+P0347,07-02-2024,Dr. Sunita Desai,Oncology,IPD,Online,109936,No,Viman Nagar
+P0348,02-09-2024,Dr. Sunita Desai,Oncology,IPD,Walk-In,54739,No,Baner
+P0349,18-04-2024,Dr. Sunita Desai,Oncology,IPD,Doctor Referral,112894,No,Kalyani Nagar
+P0350,04-05-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,5022,Yes,Pimpri
+P0351,13-07-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,3026,Yes,Kalyani Nagar
+P0352,26-08-2024,Dr. Priya Mehta,Orthopaedics,IPD,Camp,76537,No,Wakad
+P0353,14-04-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,5108,No,Hadapsar
+P0354,09-01-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,5244,No,Pimpri
+P0355,19-03-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,5167,No,Kalyani Nagar
+P0356,08-10-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,6427,Yes,Kalyani Nagar
+P0357,23-08-2024,Dr. Anil Kulkarni,Neurology,IPD,Walk-In,37185,Yes,Kalyani Nagar
+P0358,04-04-2024,Dr. Rajesh Sharma,Cardiology,OPD,Doctor Referral,7201,No,Baner
+P0359,30-07-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,23908,No,Baner
+P0360,21-04-2024,Dr. Meera Iyer,Dermatology,OPD,Online,5724,No,Kalyani Nagar
+P0361,03-12-2024,Dr. Meera Iyer,Dermatology,OPD,Online,5019,Yes,Baner
+P0362,28-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,640,Yes,Aundh
+P0363,01-04-2024,Dr. Priya Mehta,Orthopaedics,IPD,Online,34516,Yes,Pimpri
+P0364,30-06-2024,Dr. Vikram Joshi,Gynaecology,IPD,Doctor Referral,63896,No,Kalyani Nagar
+P0365,16-10-2024,Dr. Sunita Desai,Oncology,IPD,Corporate,54318,No,Kothrud
+P0366,30-11-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,3589,Yes,Baner
+P0367,22-11-2024,Dr. Rajesh Sharma,Cardiology,IPD,Doctor Referral,80517,No,Wakad
+P0368,16-10-2024,Dr. Priya Mehta,Orthopaedics,IPD,Doctor Referral,45115,Yes,Kalyani Nagar
+P0369,18-05-2024,Dr. Rajesh Sharma,Cardiology,IPD,Camp,51749,No,Baner
+P0370,01-04-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,5308,Yes,Aundh
+P0371,09-02-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,5142,No,Aundh
+P0372,12-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,1646,No,Kothrud
+P0373,13-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,2401,No,Wakad
+P0374,05-11-2024,Dr. Sanjay Patil,General Medicine,IPD,Walk-In,18883,Yes,Kalyani Nagar
+P0375,08-09-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,4037,Yes,Aundh
+P0376,13-02-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,24634,Yes,Hadapsar
+P0377,13-07-2024,Dr. Anil Kulkarni,Neurology,IPD,Walk-In,62277,Yes,Baner
+P0378,06-06-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,1337,Yes,Hadapsar
+P0379,08-08-2024,Dr. Meera Iyer,Dermatology,OPD,Online,3842,Yes,Kothrud
+P0380,30-06-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,7575,Yes,Pimpri
+P0381,30-07-2024,Dr. Sanjay Patil,General Medicine,IPD,Camp,88339,No,Viman Nagar
+P0382,19-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,1637,Yes,Pimpri
+P0383,09-09-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,2760,Yes,Kalyani Nagar
+P0384,09-02-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,6405,Yes,Viman Nagar
+P0385,22-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,3741,Yes,Aundh
+P0386,17-06-2024,Dr. Meera Iyer,Dermatology,OPD,Camp,5369,Yes,Wakad
+P0387,04-11-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,3762,No,Pimpri
+P0388,21-12-2024,Dr. Meera Iyer,Dermatology,IPD,Corporate,57714,Yes,Aundh
+P0389,05-07-2024,Dr. Priya Mehta,Orthopaedics,IPD,Corporate,92624,No,Hadapsar
+P0390,15-12-2024,Dr. Rajesh Sharma,Cardiology,IPD,Insurance,107847,Yes,Pimpri
+P0391,20-12-2024,Dr. Priya Mehta,Orthopaedics,IPD,Insurance,103208,Yes,Pimpri
+P0392,03-05-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,3966,No,Kothrud
+P0393,17-08-2024,Dr. Meera Iyer,Dermatology,OPD,Online,4650,No,Aundh
+P0394,05-10-2024,Dr. Rajesh Sharma,Cardiology,IPD,Walk-In,106964,No,Kothrud
+P0395,25-02-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,1862,Yes,Baner
+P0396,15-10-2024,Dr. Sanjay Patil,General Medicine,IPD,Walk-In,119363,Yes,Baner
+P0397,20-02-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,4749,Yes,Viman Nagar
+P0398,16-08-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,5321,No,Hadapsar
+P0399,25-06-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,3907,No,Kothrud
+P0400,29-02-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,4230,No,Kalyani Nagar
+P0401,27-06-2024,Dr. Meera Iyer,Dermatology,OPD,Camp,6207,Yes,Kothrud
+P0402,02-06-2024,Dr. Rajesh Sharma,Cardiology,IPD,Doctor Referral,17960,No,Kothrud
+P0403,12-12-2024,Dr. Anil Kulkarni,Neurology,IPD,Camp,46970,Yes,Hadapsar
+P0404,18-06-2024,Dr. Sanjay Patil,General Medicine,IPD,Corporate,119563,Yes,Hadapsar
+P0405,05-04-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,5530,No,Kalyani Nagar
+P0406,30-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,2259,Yes,Kothrud
+P0407,22-10-2024,Dr. Priya Mehta,Orthopaedics,IPD,Online,39505,Yes,Viman Nagar
+P0408,22-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,4823,No,Wakad
+P0409,01-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,1435,Yes,Kalyani Nagar
+P0410,12-11-2024,Dr. Anil Kulkarni,Neurology,IPD,Camp,119937,Yes,Kothrud
+P0411,10-12-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,3001,Yes,Wakad
+P0412,21-12-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,5385,Yes,Aundh
+P0413,04-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,6180,No,Hadapsar
+P0414,11-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,2032,Yes,Kalyani Nagar
+P0415,13-11-2024,Dr. Rajesh Sharma,Cardiology,IPD,Doctor Referral,78518,Yes,Aundh
+P0416,14-10-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,3904,No,Kalyani Nagar
+P0417,07-09-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,7019,No,Pimpri
+P0418,17-01-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,1877,No,Kalyani Nagar
+P0419,08-10-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,6849,Yes,Wakad
+P0420,04-10-2024,Dr. Rajesh Sharma,Cardiology,IPD,Insurance,86611,Yes,Aundh
+P0421,22-02-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,4184,Yes,Kothrud
+P0422,12-08-2024,Dr. Priya Mehta,Orthopaedics,IPD,Corporate,42509,No,Wakad
+P0423,29-12-2024,Dr. Sanjay Patil,General Medicine,OPD,Corporate,6929,Yes,Viman Nagar
+P0424,31-01-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,4913,Yes,Pimpri
+P0425,28-05-2024,Dr. Vikram Joshi,Gynaecology,IPD,Online,104037,No,Hadapsar
+P0426,29-07-2024,Dr. Rajesh Sharma,Cardiology,IPD,Camp,31631,No,Hadapsar
+P0427,07-05-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,114807,No,Aundh
+P0428,07-09-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,5643,Yes,Kalyani Nagar
+P0429,08-02-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,2779,No,Wakad
+P0430,20-08-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,7618,No,Kothrud
+P0431,22-08-2024,Dr. Kavita Nair,Paediatrics,IPD,Online,67129,Yes,Aundh
+P0432,18-04-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,3266,Yes,Hadapsar
+P0433,16-10-2024,Dr. Meera Iyer,Dermatology,IPD,Camp,114910,Yes,Kothrud
+P0434,16-11-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,4115,Yes,Aundh
+P0435,13-04-2024,Dr. Anil Kulkarni,Neurology,IPD,Walk-In,35837,No,Pimpri
+P0436,17-02-2024,Dr. Kavita Nair,Paediatrics,OPD,Walk-In,5943,No,Hadapsar
+P0437,27-01-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,6229,No,Aundh
+P0438,01-12-2024,Dr. Priya Mehta,Orthopaedics,IPD,Doctor Referral,42973,Yes,Hadapsar
+P0439,30-10-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,576,Yes,Wakad
+P0440,02-03-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,1080,Yes,Kothrud
+P0441,22-02-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,1623,Yes,Hadapsar
+P0442,24-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,569,Yes,Hadapsar
+P0443,13-08-2024,Dr. Kavita Nair,Paediatrics,IPD,Camp,113077,Yes,Aundh
+P0444,11-11-2024,Dr. Meera Iyer,Dermatology,IPD,Doctor Referral,28168,Yes,Kothrud
+P0445,28-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,3076,No,Viman Nagar
+P0446,21-05-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,5415,No,Pimpri
+P0447,19-12-2024,Dr. Rajesh Sharma,Cardiology,IPD,Camp,54537,Yes,Viman Nagar
+P0448,19-07-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,4554,Yes,Viman Nagar
+P0449,12-09-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,3458,No,Hadapsar
+P0450,17-07-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,1915,No,Kothrud
+P0451,09-01-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,826,No,Aundh
+P0452,16-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,6784,Yes,Aundh
+P0453,12-02-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,1147,Yes,Viman Nagar
+P0454,20-03-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,6752,No,Kothrud
+P0455,07-06-2024,Dr. Sanjay Patil,General Medicine,IPD,Corporate,22589,Yes,Aundh
+P0456,29-02-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,3033,No,Hadapsar
+P0457,02-03-2024,Dr. Rajesh Sharma,Cardiology,IPD,Camp,16487,Yes,Wakad
+P0458,24-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,6642,No,Pimpri
+P0459,01-03-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,2728,Yes,Pimpri
+P0460,30-12-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,3450,Yes,Hadapsar
+P0461,07-07-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,7825,Yes,Kothrud
+P0462,26-04-2024,Dr. Rajesh Sharma,Cardiology,OPD,Doctor Referral,2503,Yes,Wakad
+P0463,15-07-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,5029,No,Aundh
+P0464,24-04-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,3120,Yes,Kothrud
+P0465,19-10-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,7888,Yes,Viman Nagar
+P0466,21-09-2024,Dr. Rajesh Sharma,Cardiology,IPD,Doctor Referral,75960,No,Pimpri
+P0467,16-06-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,3522,Yes,Pimpri
+P0468,14-11-2024,Dr. Sunita Desai,Oncology,OPD,Online,4541,No,Viman Nagar
+P0469,06-10-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,695,Yes,Wakad
+P0470,21-11-2024,Dr. Rajesh Sharma,Cardiology,IPD,Doctor Referral,114474,No,Pimpri
+P0471,23-02-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,3939,Yes,Baner
+P0472,13-03-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,7850,No,Aundh
+P0473,24-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,1195,Yes,Hadapsar
+P0474,22-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,1010,Yes,Hadapsar
+P0475,01-05-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,7060,Yes,Wakad
+P0476,11-06-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,2160,Yes,Kothrud
+P0477,20-03-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,3072,Yes,Wakad
+P0478,16-04-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,7483,Yes,Hadapsar
+P0479,17-12-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,94076,Yes,Wakad
+P0480,16-03-2024,Dr. Priya Mehta,Orthopaedics,IPD,Walk-In,66936,Yes,Pimpri
+P0481,13-05-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,7500,Yes,Viman Nagar
+P0482,18-02-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,1494,Yes,Viman Nagar
+P0483,07-03-2024,Dr. Sunita Desai,Oncology,IPD,Walk-In,104952,Yes,Kothrud
+P0484,25-10-2024,Dr. Vikram Joshi,Gynaecology,IPD,Doctor Referral,17857,No,Viman Nagar
+P0485,26-11-2024,Dr. Meera Iyer,Dermatology,IPD,Doctor Referral,58456,Yes,Kalyani Nagar
+P0486,26-01-2024,Dr. Anil Kulkarni,Neurology,IPD,Insurance,109952,Yes,Baner
+P0487,14-07-2024,Dr. Sanjay Patil,General Medicine,OPD,Corporate,7940,Yes,Pimpri
+P0488,16-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,5554,Yes,Pimpri
+P0489,12-09-2024,Dr. Sanjay Patil,General Medicine,IPD,Insurance,22992,Yes,Aundh
+P0490,11-03-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,2541,Yes,Baner
+P0491,14-07-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,3318,No,Wakad
+P0492,17-07-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,5391,Yes,Pimpri
+P0493,30-01-2024,Dr. Meera Iyer,Dermatology,OPD,Online,2406,No,Kothrud
+P0494,06-05-2024,Dr. Sunita Desai,Oncology,OPD,Camp,958,No,Viman Nagar
+P0495,21-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Corporate,1942,Yes,Wakad
+P0496,23-12-2024,Dr. Kavita Nair,Paediatrics,IPD,Doctor Referral,107202,No,Hadapsar
+P0497,15-10-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,86057,Yes,Kalyani Nagar
+P0498,20-01-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,2292,Yes,Kalyani Nagar
+P0499,01-01-2024,Dr. Kavita Nair,Paediatrics,IPD,Corporate,32103,Yes,Hadapsar
+P0500,14-06-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,6272,No,Kothrud
+P0501,26-09-2024,Dr. Kavita Nair,Paediatrics,IPD,Walk-In,107345,No,Aundh
+P0502,27-10-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,1617,No,Aundh
+P0503,23-11-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,6293,No,Wakad
+P0504,24-04-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,6140,Yes,Hadapsar
+P0505,01-01-2024,Dr. Sanjay Patil,General Medicine,IPD,Online,19244,Yes,Wakad
+P0506,09-11-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,4564,Yes,Kothrud
+P0507,01-05-2024,Dr. Kavita Nair,Paediatrics,IPD,Corporate,98386,No,Kothrud
+P0508,28-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Walk-In,2217,Yes,Kothrud
+P0509,28-06-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,15167,Yes,Kalyani Nagar
+P0510,02-08-2024,Dr. Anil Kulkarni,Neurology,IPD,Insurance,64638,Yes,Aundh
+P0511,21-02-2024,Dr. Meera Iyer,Dermatology,IPD,Online,100323,No,Viman Nagar
+P0512,24-03-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,2915,Yes,Pimpri
+P0513,23-02-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,1818,No,Kothrud
+P0514,22-06-2024,Dr. Meera Iyer,Dermatology,IPD,Insurance,100673,Yes,Aundh
+P0515,21-03-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,2056,Yes,Pimpri
+P0516,04-12-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,906,Yes,Kalyani Nagar
+P0517,19-03-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,1217,Yes,Kalyani Nagar
+P0518,12-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,5728,Yes,Kothrud
+P0519,30-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,4357,Yes,Pimpri
+P0520,16-02-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,3526,Yes,Baner
+P0521,14-05-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,7357,Yes,Baner
+P0522,18-03-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,7120,Yes,Viman Nagar
+P0523,10-10-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,69870,No,Kalyani Nagar
+P0524,20-10-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,3734,No,Baner
+P0525,14-09-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,1916,No,Hadapsar
+P0526,18-04-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,1141,No,Aundh
+P0527,13-04-2024,Dr. Anil Kulkarni,Neurology,IPD,Walk-In,56910,No,Kothrud
+P0528,14-02-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,3171,No,Kalyani Nagar
+P0529,07-01-2024,Dr. Sanjay Patil,General Medicine,OPD,Corporate,1714,Yes,Kothrud
+P0530,24-02-2024,Dr. Priya Mehta,Orthopaedics,IPD,Online,60071,No,Pimpri
+P0531,15-07-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,806,Yes,Aundh
+P0532,14-03-2024,Dr. Sanjay Patil,General Medicine,OPD,Walk-In,6156,Yes,Kalyani Nagar
+P0533,17-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Walk-In,3047,Yes,Kalyani Nagar
+P0534,22-12-2024,Dr. Priya Mehta,Orthopaedics,IPD,Corporate,32614,Yes,Kalyani Nagar
+P0535,13-06-2024,Dr. Vikram Joshi,Gynaecology,IPD,Online,99614,Yes,Kalyani Nagar
+P0536,18-04-2024,Dr. Sanjay Patil,General Medicine,IPD,Online,64009,No,Hadapsar
+P0537,03-02-2024,Dr. Vikram Joshi,Gynaecology,IPD,Insurance,32779,No,Baner
+P0538,29-03-2024,Dr. Sunita Desai,Oncology,IPD,Corporate,22553,Yes,Kalyani Nagar
+P0539,26-01-2024,Dr. Kavita Nair,Paediatrics,IPD,Walk-In,63280,No,Aundh
+P0540,21-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,3551,Yes,Kalyani Nagar
+P0541,31-03-2024,Dr. Meera Iyer,Dermatology,OPD,Walk-In,3320,Yes,Pimpri
+P0542,18-12-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,906,Yes,Viman Nagar
+P0543,23-04-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,5837,Yes,Baner
+P0544,15-12-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,5803,Yes,Baner
+P0545,24-04-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,6338,No,Pimpri
+P0546,04-08-2024,Dr. Sanjay Patil,General Medicine,IPD,Insurance,48029,Yes,Pimpri
+P0547,12-12-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,4690,No,Wakad
+P0548,14-10-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,4446,Yes,Pimpri
+P0549,23-11-2024,Dr. Kavita Nair,Paediatrics,IPD,Walk-In,100998,No,Pimpri
+P0550,06-04-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,7870,Yes,Aundh
+P0551,04-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,708,No,Pimpri
+P0552,12-05-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,789,Yes,Viman Nagar
+P0553,24-06-2024,Dr. Sunita Desai,Oncology,OPD,Camp,6929,Yes,Wakad
+P0554,16-09-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,88170,Yes,Kothrud
+P0555,29-08-2024,Dr. Anil Kulkarni,Neurology,IPD,Camp,88273,No,Hadapsar
+P0556,14-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,3410,Yes,Pimpri
+P0557,03-08-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,2908,Yes,Kothrud
+P0558,28-08-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,91062,No,Kothrud
+P0559,29-08-2024,Dr. Sunita Desai,Oncology,OPD,Camp,3626,Yes,Aundh
+P0560,28-01-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,3307,Yes,Kalyani Nagar
+P0561,14-03-2024,Dr. Kavita Nair,Paediatrics,IPD,Corporate,117097,Yes,Wakad
+P0562,19-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,538,Yes,Viman Nagar
+P0563,27-03-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,1560,Yes,Aundh
+P0564,25-07-2024,Dr. Sanjay Patil,General Medicine,IPD,Insurance,15611,Yes,Viman Nagar
+P0565,10-07-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,39979,Yes,Baner
+P0566,16-11-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,3056,Yes,Aundh
+P0567,14-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,2942,No,Kalyani Nagar
+P0568,23-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,1596,Yes,Kalyani Nagar
+P0569,02-07-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,656,Yes,Hadapsar
+P0570,18-04-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,1508,Yes,Baner
+P0571,11-07-2024,Dr. Vikram Joshi,Gynaecology,IPD,Online,21368,Yes,Baner
+P0572,04-12-2024,Dr. Priya Mehta,Orthopaedics,OPD,Doctor Referral,895,No,Aundh
+P0573,15-08-2024,Dr. Sanjay Patil,General Medicine,OPD,Walk-In,4386,No,Viman Nagar
+P0574,21-12-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,1327,No,Pimpri
+P0575,14-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,4690,No,Kothrud
+P0576,24-05-2024,Dr. Priya Mehta,Orthopaedics,IPD,Insurance,41037,Yes,Pimpri
+P0577,24-09-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,2919,Yes,Kalyani Nagar
+P0578,16-04-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,604,No,Kothrud
+P0579,20-10-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,6885,Yes,Kothrud
+P0580,11-05-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,2663,Yes,Kothrud
+P0581,30-03-2024,Dr. Rajesh Sharma,Cardiology,IPD,Walk-In,103705,Yes,Kothrud
+P0582,18-02-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,5934,Yes,Wakad
+P0583,02-07-2024,Dr. Meera Iyer,Dermatology,IPD,Walk-In,111084,Yes,Wakad
+P0584,03-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,2726,No,Kalyani Nagar
+P0585,03-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,6450,Yes,Hadapsar
+P0586,23-02-2024,Dr. Sanjay Patil,General Medicine,IPD,Insurance,89572,No,Hadapsar
+P0587,08-11-2024,Dr. Sanjay Patil,General Medicine,IPD,Online,18777,No,Hadapsar
+P0588,04-09-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,4110,Yes,Pimpri
+P0589,01-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,4799,No,Viman Nagar
+P0590,08-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,6239,Yes,Aundh
+P0591,04-12-2024,Dr. Sunita Desai,Oncology,OPD,Camp,6040,Yes,Hadapsar
+P0592,12-10-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,4641,No,Kalyani Nagar
+P0593,25-03-2024,Dr. Priya Mehta,Orthopaedics,IPD,Walk-In,46574,Yes,Pimpri
+P0594,26-01-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,3803,No,Kothrud
+P0595,23-08-2024,Dr. Meera Iyer,Dermatology,IPD,Insurance,26536,No,Kalyani Nagar
+P0596,10-06-2024,Dr. Priya Mehta,Orthopaedics,IPD,Camp,100638,Yes,Aundh
+P0597,30-07-2024,Dr. Rajesh Sharma,Cardiology,OPD,Doctor Referral,7265,Yes,Pimpri
+P0598,17-09-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,3292,Yes,Baner
+P0599,24-04-2024,Dr. Meera Iyer,Dermatology,OPD,Online,5414,Yes,Wakad
+P0600,19-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,2316,Yes,Wakad
+P0601,20-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,6251,Yes,Hadapsar
+P0602,09-09-2024,Dr. Anil Kulkarni,Neurology,IPD,Camp,109576,Yes,Pimpri
+P0603,08-11-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,2266,Yes,Viman Nagar
+P0604,22-06-2024,Dr. Priya Mehta,Orthopaedics,IPD,Doctor Referral,98000,No,Kothrud
+P0605,18-08-2024,Dr. Meera Iyer,Dermatology,OPD,Online,1602,No,Baner
+P0606,28-09-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,7371,Yes,Hadapsar
+P0607,20-12-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,28573,Yes,Wakad
+P0608,15-09-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,6173,No,Pimpri
+P0609,22-07-2024,Dr. Kavita Nair,Paediatrics,IPD,Insurance,32481,Yes,Pimpri
+P0610,25-12-2024,Dr. Kavita Nair,Paediatrics,IPD,Online,97913,Yes,Viman Nagar
+P0611,15-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,1586,No,Hadapsar
+P0612,14-09-2024,Dr. Kavita Nair,Paediatrics,IPD,Walk-In,88699,Yes,Aundh
+P0613,11-12-2024,Dr. Vikram Joshi,Gynaecology,IPD,Insurance,16673,Yes,Baner
+P0614,14-07-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,2137,Yes,Hadapsar
+P0615,26-05-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,6157,No,Viman Nagar
+P0616,04-10-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,1339,Yes,Viman Nagar
+P0617,27-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,2856,No,Baner
+P0618,14-07-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,3061,No,Baner
+P0619,07-01-2024,Dr. Vikram Joshi,Gynaecology,OPD,Insurance,7299,Yes,Wakad
+P0620,28-10-2024,Dr. Sunita Desai,Oncology,IPD,Corporate,53558,Yes,Kothrud
+P0621,05-04-2024,Dr. Anil Kulkarni,Neurology,IPD,Doctor Referral,64440,Yes,Pimpri
+P0622,11-10-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,7430,Yes,Wakad
+P0623,26-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,5389,Yes,Pimpri
+P0624,08-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,3103,Yes,Hadapsar
+P0625,23-09-2024,Dr. Priya Mehta,Orthopaedics,IPD,Corporate,69516,Yes,Aundh
+P0626,17-02-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,5934,Yes,Wakad
+P0627,30-05-2024,Dr. Sunita Desai,Oncology,IPD,Online,84533,Yes,Baner
+P0628,28-02-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,5527,No,Viman Nagar
+P0629,21-01-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,3661,Yes,Pimpri
+P0630,13-01-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,4150,Yes,Pimpri
+P0631,29-11-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,1286,Yes,Baner
+P0632,16-11-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,6837,Yes,Aundh
+P0633,23-02-2024,Dr. Sunita Desai,Oncology,OPD,Camp,7697,No,Aundh
+P0634,27-11-2024,Dr. Priya Mehta,Orthopaedics,IPD,Corporate,18113,Yes,Wakad
+P0635,20-01-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,7006,Yes,Kothrud
+P0636,21-10-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,65860,Yes,Aundh
+P0637,09-08-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,1469,Yes,Kothrud
+P0638,26-10-2024,Dr. Rajesh Sharma,Cardiology,IPD,Doctor Referral,61884,No,Kothrud
+P0639,28-05-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,6769,No,Aundh
+P0640,21-07-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,2301,Yes,Aundh
+P0641,06-10-2024,Dr. Vikram Joshi,Gynaecology,IPD,Corporate,54066,No,Wakad
+P0642,06-01-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,5191,Yes,Kothrud
+P0643,05-06-2024,Dr. Sunita Desai,Oncology,IPD,Camp,60069,Yes,Hadapsar
+P0644,23-03-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,2091,Yes,Baner
+P0645,08-10-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,2881,No,Pimpri
+P0646,20-02-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,58365,Yes,Viman Nagar
+P0647,21-02-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,3103,Yes,Wakad
+P0648,11-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,5133,Yes,Wakad
+P0649,07-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,6936,Yes,Aundh
+P0650,21-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,3216,No,Kalyani Nagar
+P0651,16-08-2024,Dr. Kavita Nair,Paediatrics,IPD,Insurance,87308,Yes,Kothrud
+P0652,23-05-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,49502,No,Kothrud
+P0653,08-02-2024,Dr. Rajesh Sharma,Cardiology,IPD,Camp,19088,No,Aundh
+P0654,29-10-2024,Dr. Sunita Desai,Oncology,IPD,Online,49159,Yes,Kalyani Nagar
+P0655,30-11-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,7802,No,Pimpri
+P0656,09-03-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,3750,Yes,Baner
+P0657,05-12-2024,Dr. Sunita Desai,Oncology,IPD,Online,104674,Yes,Hadapsar
+P0658,16-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Online,5901,No,Hadapsar
+P0659,04-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,2398,Yes,Wakad
+P0660,29-04-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,7936,No,Aundh
+P0661,28-08-2024,Dr. Meera Iyer,Dermatology,IPD,Doctor Referral,100003,Yes,Pimpri
+P0662,14-05-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,3492,Yes,Kothrud
+P0663,21-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,4730,Yes,Wakad
+P0664,06-09-2024,Dr. Meera Iyer,Dermatology,IPD,Doctor Referral,80776,No,Kalyani Nagar
+P0665,25-03-2024,Dr. Sunita Desai,Oncology,OPD,Camp,2800,Yes,Hadapsar
+P0666,21-03-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,5915,Yes,Wakad
+P0667,28-02-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,2226,Yes,Aundh
+P0668,12-01-2024,Dr. Sunita Desai,Oncology,OPD,Online,5352,Yes,Baner
+P0669,20-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,1974,Yes,Aundh
+P0670,02-11-2024,Dr. Rajesh Sharma,Cardiology,IPD,Camp,101736,No,Kothrud
+P0671,20-04-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,7604,Yes,Viman Nagar
+P0672,29-07-2024,Dr. Anil Kulkarni,Neurology,IPD,Corporate,96685,No,Pimpri
+P0673,26-03-2024,Dr. Kavita Nair,Paediatrics,IPD,Online,92410,Yes,Aundh
+P0674,16-07-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,4782,No,Aundh
+P0675,17-03-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,5413,Yes,Kothrud
+P0676,17-02-2024,Dr. Meera Iyer,Dermatology,OPD,Online,4917,No,Aundh
+P0677,24-09-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,6215,Yes,Viman Nagar
+P0678,03-09-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,7937,No,Kothrud
+P0679,05-08-2024,Dr. Anil Kulkarni,Neurology,OPD,Corporate,7955,No,Pimpri
+P0680,02-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Doctor Referral,6309,No,Baner
+P0681,22-10-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,5862,Yes,Wakad
+P0682,28-07-2024,Dr. Kavita Nair,Paediatrics,OPD,Insurance,5837,Yes,Pimpri
+P0683,01-10-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,2757,No,Aundh
+P0684,14-04-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,4452,Yes,Kalyani Nagar
+P0685,09-05-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,3761,No,Kothrud
+P0686,27-04-2024,Dr. Meera Iyer,Dermatology,IPD,Corporate,28143,Yes,Aundh
+P0687,22-06-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,543,No,Hadapsar
+P0688,29-08-2024,Dr. Sanjay Patil,General Medicine,OPD,Walk-In,2316,Yes,Baner
+P0689,15-07-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,2846,No,Baner
+P0690,30-03-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,7467,No,Pimpri
+P0691,09-04-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,82608,No,Hadapsar
+P0692,11-12-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,502,No,Kothrud
+P0693,21-05-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,3821,Yes,Baner
+P0694,26-12-2024,Dr. Priya Mehta,Orthopaedics,IPD,Online,52289,No,Wakad
+P0695,26-06-2024,Dr. Vikram Joshi,Gynaecology,OPD,Corporate,4225,No,Baner
+P0696,13-05-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,5076,Yes,Pimpri
+P0697,23-06-2024,Dr. Priya Mehta,Orthopaedics,IPD,Walk-In,85504,No,Pimpri
+P0698,21-12-2024,Dr. Meera Iyer,Dermatology,IPD,Online,78390,No,Wakad
+P0699,22-08-2024,Dr. Meera Iyer,Dermatology,IPD,Doctor Referral,78172,Yes,Kothrud
+P0700,14-07-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,7054,Yes,Wakad
+P0701,21-09-2024,Dr. Rajesh Sharma,Cardiology,IPD,Walk-In,47539,Yes,Aundh
+P0702,10-12-2024,Dr. Kavita Nair,Paediatrics,OPD,Corporate,4403,Yes,Viman Nagar
+P0703,20-10-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,6096,No,Viman Nagar
+P0704,12-09-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,7649,Yes,Viman Nagar
+P0705,13-04-2024,Dr. Sunita Desai,Oncology,IPD,Walk-In,35446,No,Kothrud
+P0706,10-02-2024,Dr. Meera Iyer,Dermatology,OPD,Online,846,No,Wakad
+P0707,13-11-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,7616,Yes,Hadapsar
+P0708,18-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,1550,Yes,Aundh
+P0709,01-09-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,7548,No,Hadapsar
+P0710,22-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,3085,No,Baner
+P0711,11-12-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,3165,Yes,Pimpri
+P0712,05-04-2024,Dr. Vikram Joshi,Gynaecology,OPD,Insurance,5522,Yes,Hadapsar
+P0713,12-09-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,6661,Yes,Aundh
+P0714,23-05-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,5217,No,Kothrud
+P0715,18-05-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,2106,Yes,Hadapsar
+P0716,30-08-2024,Dr. Rajesh Sharma,Cardiology,OPD,Insurance,1601,No,Wakad
+P0717,06-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,890,Yes,Hadapsar
+P0718,31-01-2024,Dr. Sunita Desai,Oncology,IPD,Insurance,97557,Yes,Wakad
+P0719,13-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,7135,Yes,Baner
+P0720,29-07-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,5460,Yes,Hadapsar
+P0721,25-05-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,4493,No,Kalyani Nagar
+P0722,10-02-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,5674,No,Hadapsar
+P0723,23-11-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,5182,Yes,Kothrud
+P0724,10-02-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,3095,No,Pimpri
+P0725,05-11-2024,Dr. Sanjay Patil,General Medicine,OPD,Insurance,6897,No,Wakad
+P0726,27-10-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,7497,Yes,Viman Nagar
+P0727,04-12-2024,Dr. Vikram Joshi,Gynaecology,IPD,Camp,113269,Yes,Hadapsar
+P0728,22-07-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,4992,Yes,Aundh
+P0729,25-09-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,1772,Yes,Aundh
+P0730,07-06-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,4130,Yes,Hadapsar
+P0731,26-09-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,3423,No,Wakad
+P0732,31-08-2024,Dr. Meera Iyer,Dermatology,IPD,Online,50705,Yes,Hadapsar
+P0733,23-12-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,5669,No,Aundh
+P0734,25-09-2024,Dr. Vikram Joshi,Gynaecology,IPD,Insurance,85735,Yes,Kothrud
+P0735,14-08-2024,Dr. Vikram Joshi,Gynaecology,OPD,Walk-In,1775,Yes,Baner
+P0736,24-09-2024,Dr. Anil Kulkarni,Neurology,OPD,Insurance,4883,Yes,Kalyani Nagar
+P0737,01-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Insurance,7036,Yes,Viman Nagar
+P0738,04-01-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,4080,Yes,Hadapsar
+P0739,26-11-2024,Dr. Sanjay Patil,General Medicine,IPD,Corporate,49469,Yes,Viman Nagar
+P0740,21-09-2024,Dr. Vikram Joshi,Gynaecology,OPD,Camp,4857,No,Aundh
+P0741,06-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,1404,Yes,Kalyani Nagar
+P0742,19-05-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,1746,Yes,Baner
+P0743,05-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,6358,Yes,Baner
+P0744,29-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,2279,Yes,Pimpri
+P0745,12-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,3205,Yes,Hadapsar
+P0746,29-01-2024,Dr. Vikram Joshi,Gynaecology,IPD,Doctor Referral,86197,Yes,Viman Nagar
+P0747,08-05-2024,Dr. Sanjay Patil,General Medicine,IPD,Doctor Referral,115682,No,Aundh
+P0748,14-08-2024,Dr. Sunita Desai,Oncology,IPD,Doctor Referral,41106,Yes,Kothrud
+P0749,23-09-2024,Dr. Sunita Desai,Oncology,OPD,Camp,3056,No,Hadapsar
+P0750,18-11-2024,Dr. Rajesh Sharma,Cardiology,IPD,Online,83278,Yes,Kalyani Nagar
+P0751,22-11-2024,Dr. Vikram Joshi,Gynaecology,OPD,Doctor Referral,7575,No,Kothrud
+P0752,30-04-2024,Dr. Sanjay Patil,General Medicine,OPD,Corporate,7007,Yes,Kothrud
+P0753,21-07-2024,Dr. Sunita Desai,Oncology,OPD,Doctor Referral,5260,No,Kalyani Nagar
+P0754,18-12-2024,Dr. Anil Kulkarni,Neurology,OPD,Doctor Referral,2537,Yes,Kothrud
+P0755,17-12-2024,Dr. Kavita Nair,Paediatrics,IPD,Camp,22871,Yes,Hadapsar
+P0756,25-12-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,3094,No,Wakad
+P0757,12-08-2024,Dr. Sunita Desai,Oncology,OPD,Insurance,3434,No,Pimpri
+P0758,21-01-2024,Dr. Meera Iyer,Dermatology,IPD,Online,53628,Yes,Kalyani Nagar
+P0759,07-04-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,6499,Yes,Hadapsar
+P0760,05-02-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,4936,Yes,Baner
+P0761,22-11-2024,Dr. Sanjay Patil,General Medicine,IPD,Doctor Referral,96229,No,Viman Nagar
+P0762,13-06-2024,Dr. Priya Mehta,Orthopaedics,OPD,Online,7209,Yes,Kalyani Nagar
+P0763,09-10-2024,Dr. Anil Kulkarni,Neurology,OPD,Walk-In,3857,Yes,Kothrud
+P0764,19-02-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,1963,No,Viman Nagar
+P0765,24-02-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,5177,Yes,Aundh
+P0766,02-12-2024,Dr. Meera Iyer,Dermatology,OPD,Camp,5335,Yes,Wakad
+P0767,23-04-2024,Dr. Priya Mehta,Orthopaedics,OPD,Corporate,5871,Yes,Kothrud
+P0768,27-08-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,7794,Yes,Wakad
+P0769,28-12-2024,Dr. Rajesh Sharma,Cardiology,IPD,Walk-In,84339,Yes,Kothrud
+P0770,04-06-2024,Dr. Priya Mehta,Orthopaedics,IPD,Online,27729,Yes,Viman Nagar
+P0771,29-09-2024,Dr. Sanjay Patil,General Medicine,OPD,Online,5881,Yes,Hadapsar
+P0772,12-10-2024,Dr. Sanjay Patil,General Medicine,IPD,Camp,90571,Yes,Kalyani Nagar
+P0773,25-12-2024,Dr. Sanjay Patil,General Medicine,IPD,Corporate,118869,Yes,Aundh
+P0774,15-09-2024,Dr. Kavita Nair,Paediatrics,OPD,Online,5414,Yes,Wakad
+P0775,10-06-2024,Dr. Kavita Nair,Paediatrics,IPD,Insurance,115163,Yes,Wakad
+P0776,07-11-2024,Dr. Sunita Desai,Oncology,OPD,Corporate,3572,No,Pimpri
+P0777,03-07-2024,Dr. Meera Iyer,Dermatology,OPD,Insurance,501,No,Pimpri
+P0778,01-11-2024,Dr. Rajesh Sharma,Cardiology,OPD,Walk-In,553,Yes,Viman Nagar
+P0779,19-04-2024,Dr. Kavita Nair,Paediatrics,OPD,Camp,7236,Yes,Hadapsar
+P0780,18-02-2024,Dr. Rajesh Sharma,Cardiology,OPD,Corporate,1633,Yes,Viman Nagar
+P0781,29-04-2024,Dr. Vikram Joshi,Gynaecology,IPD,Doctor Referral,89774,Yes,Viman Nagar
+P0782,09-02-2024,Dr. Kavita Nair,Paediatrics,IPD,Corporate,78999,No,Kothrud
+P0783,31-10-2024,Dr. Vikram Joshi,Gynaecology,OPD,Online,3625,Yes,Baner
+P0784,20-06-2024,Dr. Kavita Nair,Paediatrics,IPD,Insurance,69594,No,Kothrud
+P0785,26-04-2024,Dr. Rajesh Sharma,Cardiology,OPD,Camp,3633,Yes,Baner
+P0786,12-06-2024,Dr. Anil Kulkarni,Neurology,OPD,Camp,2308,Yes,Aundh
+P0787,16-08-2024,Dr. Priya Mehta,Orthopaedics,OPD,Walk-In,6941,Yes,Hadapsar
+P0788,21-06-2024,Dr. Priya Mehta,Orthopaedics,OPD,Camp,903,Yes,Pimpri
+P0789,13-02-2024,Dr. Sanjay Patil,General Medicine,OPD,Camp,1568,No,Kalyani Nagar
+P0790,13-10-2024,Dr. Sunita Desai,Oncology,OPD,Camp,5180,Yes,Viman Nagar
+P0791,04-05-2024,Dr. Priya Mehta,Orthopaedics,OPD,Insurance,3149,No,Kothrud
+P0792,27-02-2024,Dr. Sanjay Patil,General Medicine,OPD,Walk-In,2060,Yes,Baner
+P0793,05-06-2024,Dr. Anil Kulkarni,Neurology,IPD,Online,72961,Yes,Kalyani Nagar
+P0794,23-01-2024,Dr. Sunita Desai,Oncology,OPD,Walk-In,1777,No,Kothrud
+P0795,27-02-2024,Dr. Rajesh Sharma,Cardiology,OPD,Online,1709,No,Pimpri
+P0796,08-01-2024,Dr. Kavita Nair,Paediatrics,OPD,Doctor Referral,2999,Yes,Baner
+P0797,18-06-2024,Dr. Sunita Desai,Oncology,IPD,Corporate,41712,Yes,Pimpri
+P0798,07-10-2024,Dr. Meera Iyer,Dermatology,OPD,Corporate,6194,No,Baner
+P0799,11-07-2024,Dr. Rajesh Sharma,Cardiology,OPD,Doctor Referral,2826,Yes,Pimpri
+P0800,28-01-2024,Dr. Meera Iyer,Dermatology,OPD,Doctor Referral,1045,Yes,Pimpri

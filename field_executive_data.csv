@@ -1,0 +1,121 @@
+Month,Executive,Region,Target_Visits,Actual_Visits,Referrals_Generated,Conversion_Rate_Pct
+Jan-2024,Rahul More,Baner,83,53,11,56.7
+Jan-2024,Pooja Shah,Kothrud,84,69,34,65.3
+Jan-2024,Amit Desai,Hadapsar,66,80,41,79.7
+Jan-2024,Sneha Joshi,Viman Nagar,94,51,21,53.0
+Jan-2024,Kiran Patil,Pimpri,89,42,12,54.9
+Jan-2024,Deepak Naik,Wakad,93,79,31,64.6
+Jan-2024,Anita Kulkarni,Aundh,70,42,32,72.4
+Jan-2024,Suresh Yadav,Kalyani Nagar,82,78,25,84.8
+Jan-2024,Meena Wagh,Baner,92,75,13,70.0
+Jan-2024,Ravi Pawar,Kothrud,84,43,45,83.0
+Feb-2024,Rahul More,Baner,74,59,31,80.9
+Feb-2024,Pooja Shah,Kothrud,68,51,34,65.8
+Feb-2024,Amit Desai,Hadapsar,99,69,36,54.6
+Feb-2024,Sneha Joshi,Viman Nagar,69,94,29,81.4
+Feb-2024,Kiran Patil,Pimpri,81,97,44,50.3
+Feb-2024,Deepak Naik,Wakad,68,109,22,79.5
+Feb-2024,Anita Kulkarni,Aundh,79,107,18,62.2
+Feb-2024,Suresh Yadav,Kalyani Nagar,69,60,30,47.7
+Feb-2024,Meena Wagh,Baner,94,55,21,57.7
+Feb-2024,Ravi Pawar,Kothrud,69,43,30,80.2
+Mar-2024,Rahul More,Baner,86,92,29,62.7
+Mar-2024,Pooja Shah,Kothrud,100,75,19,76.2
+Mar-2024,Amit Desai,Hadapsar,66,56,21,46.0
+Mar-2024,Sneha Joshi,Viman Nagar,99,74,48,67.7
+Mar-2024,Kiran Patil,Pimpri,74,69,24,72.5
+Mar-2024,Deepak Naik,Wakad,82,50,40,50.4
+Mar-2024,Anita Kulkarni,Aundh,98,100,33,52.4
+Mar-2024,Suresh Yadav,Kalyani Nagar,84,102,40,50.5
+Mar-2024,Meena Wagh,Baner,72,68,12,61.3
+Mar-2024,Ravi Pawar,Kothrud,60,74,36,53.9
+Apr-2024,Rahul More,Baner,72,66,14,52.1
+Apr-2024,Pooja Shah,Kothrud,88,102,30,79.7
+Apr-2024,Amit Desai,Hadapsar,75,94,35,76.0
+Apr-2024,Sneha Joshi,Viman Nagar,98,88,30,60.8
+Apr-2024,Kiran Patil,Pimpri,96,108,43,70.7
+Apr-2024,Deepak Naik,Wakad,62,106,16,63.1
+Apr-2024,Anita Kulkarni,Aundh,62,71,43,66.5
+Apr-2024,Suresh Yadav,Kalyani Nagar,62,89,43,75.6
+Apr-2024,Meena Wagh,Baner,63,64,28,62.6
+Apr-2024,Ravi Pawar,Kothrud,79,76,39,51.7
+May-2024,Rahul More,Baner,78,46,43,81.1
+May-2024,Pooja Shah,Kothrud,89,97,15,73.9
+May-2024,Amit Desai,Hadapsar,67,63,47,82.5
+May-2024,Sneha Joshi,Viman Nagar,94,57,35,61.5
+May-2024,Kiran Patil,Pimpri,88,43,21,63.1
+May-2024,Deepak Naik,Wakad,72,98,15,55.0
+May-2024,Anita Kulkarni,Aundh,70,55,15,49.6
+May-2024,Suresh Yadav,Kalyani Nagar,88,86,15,66.0
+May-2024,Meena Wagh,Baner,84,105,49,83.0
+May-2024,Ravi Pawar,Kothrud,84,110,34,46.8
+Jun-2024,Rahul More,Baner,70,82,46,79.9
+Jun-2024,Pooja Shah,Kothrud,69,60,19,52.2
+Jun-2024,Amit Desai,Hadapsar,63,93,29,57.4
+Jun-2024,Sneha Joshi,Viman Nagar,88,76,50,52.2
+Jun-2024,Kiran Patil,Pimpri,68,65,10,69.9
+Jun-2024,Deepak Naik,Wakad,76,41,39,64.9
+Jun-2024,Anita Kulkarni,Aundh,91,109,10,69.3
+Jun-2024,Suresh Yadav,Kalyani Nagar,91,70,23,68.6
+Jun-2024,Meena Wagh,Baner,90,98,36,62.7
+Jun-2024,Ravi Pawar,Kothrud,98,40,25,80.3
+Jul-2024,Rahul More,Baner,77,66,13,52.4
+Jul-2024,Pooja Shah,Kothrud,63,84,12,50.8
+Jul-2024,Amit Desai,Hadapsar,62,78,31,81.8
+Jul-2024,Sneha Joshi,Viman Nagar,63,53,36,84.7
+Jul-2024,Kiran Patil,Pimpri,70,76,49,71.4
+Jul-2024,Deepak Naik,Wakad,98,62,39,75.0
+Jul-2024,Anita Kulkarni,Aundh,83,44,15,75.7
+Jul-2024,Suresh Yadav,Kalyani Nagar,80,87,34,77.8
+Jul-2024,Meena Wagh,Baner,87,110,14,56.7
+Jul-2024,Ravi Pawar,Kothrud,68,55,27,58.2
+Aug-2024,Rahul More,Baner,86,107,23,72.8
+Aug-2024,Pooja Shah,Kothrud,99,47,16,67.9
+Aug-2024,Amit Desai,Hadapsar,100,107,15,64.3
+Aug-2024,Sneha Joshi,Viman Nagar,98,76,37,69.4
+Aug-2024,Kiran Patil,Pimpri,80,73,43,68.0
+Aug-2024,Deepak Naik,Wakad,99,85,18,69.6
+Aug-2024,Anita Kulkarni,Aundh,91,106,50,64.9
+Aug-2024,Suresh Yadav,Kalyani Nagar,71,69,28,84.2
+Aug-2024,Meena Wagh,Baner,60,55,11,63.6
+Aug-2024,Ravi Pawar,Kothrud,67,66,49,85.0
+Sep-2024,Rahul More,Baner,86,45,31,59.0
+Sep-2024,Pooja Shah,Kothrud,100,67,10,70.6
+Sep-2024,Amit Desai,Hadapsar,78,72,14,57.3
+Sep-2024,Sneha Joshi,Viman Nagar,92,110,30,75.7
+Sep-2024,Kiran Patil,Pimpri,67,82,31,60.8
+Sep-2024,Deepak Naik,Wakad,96,43,21,52.8
+Sep-2024,Anita Kulkarni,Aundh,81,101,40,76.9
+Sep-2024,Suresh Yadav,Kalyani Nagar,68,101,19,70.1
+Sep-2024,Meena Wagh,Baner,94,82,39,76.4
+Sep-2024,Ravi Pawar,Kothrud,86,47,43,57.0
+Oct-2024,Rahul More,Baner,80,108,11,53.3
+Oct-2024,Pooja Shah,Kothrud,81,85,14,83.8
+Oct-2024,Amit Desai,Hadapsar,77,43,31,84.3
+Oct-2024,Sneha Joshi,Viman Nagar,100,108,20,67.8
+Oct-2024,Kiran Patil,Pimpri,84,63,48,49.7
+Oct-2024,Deepak Naik,Wakad,79,80,12,55.9
+Oct-2024,Anita Kulkarni,Aundh,65,103,25,59.9
+Oct-2024,Suresh Yadav,Kalyani Nagar,79,67,43,57.1
+Oct-2024,Meena Wagh,Baner,67,87,12,76.1
+Oct-2024,Ravi Pawar,Kothrud,65,96,42,46.0
+Nov-2024,Rahul More,Baner,90,104,19,52.6
+Nov-2024,Pooja Shah,Kothrud,90,107,29,76.0
+Nov-2024,Amit Desai,Hadapsar,69,52,43,72.1
+Nov-2024,Sneha Joshi,Viman Nagar,68,66,12,63.4
+Nov-2024,Kiran Patil,Pimpri,93,54,10,57.4
+Nov-2024,Deepak Naik,Wakad,62,51,31,63.7
+Nov-2024,Anita Kulkarni,Aundh,62,53,43,75.6
+Nov-2024,Suresh Yadav,Kalyani Nagar,79,42,46,75.3
+Nov-2024,Meena Wagh,Baner,100,66,30,53.0
+Nov-2024,Ravi Pawar,Kothrud,78,75,44,57.8
+Dec-2024,Rahul More,Baner,88,55,27,51.0
+Dec-2024,Pooja Shah,Kothrud,77,54,10,83.3
+Dec-2024,Amit Desai,Hadapsar,95,105,16,53.3
+Dec-2024,Sneha Joshi,Viman Nagar,82,110,30,55.8
+Dec-2024,Kiran Patil,Pimpri,78,71,20,47.8
+Dec-2024,Deepak Naik,Wakad,99,83,44,62.7
+Dec-2024,Anita Kulkarni,Aundh,68,43,40,81.1
+Dec-2024,Suresh Yadav,Kalyani Nagar,63,53,34,47.2
+Dec-2024,Meena Wagh,Baner,87,90,21,73.2
+Dec-2024,Ravi Pawar,Kothrud,97,97,49,59.2
